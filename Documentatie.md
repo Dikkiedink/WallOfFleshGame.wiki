@@ -15,15 +15,11 @@ In de mijn game moet je dus wegrennen voor de Wall of Flesh en alle obstakels op
 
 ## Bronnen
 
-Ik heb veel tutorials gekeken van Brackeys en af en toe van andere kleinere youtubers. Verder heb ik veel hulp gekregen van mijn broer.
+Voor de audio heb ik gebruik gemaakt van de Terraria Gamepedia waar alle soundeffecten en muziek online staan.
 
-[Brackeys' beginner video's](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR53Jce9hP7G5xC4O9AgnOuL)
+[Terraria sound effects](https://terraria.gamepedia.com/Category:Sound_effects)
 
-[Shooting with Raycasts](https://www.youtube.com/watch?v=THnivyG0Mvo)
-
-[Random Tiles](https://www.youtube.com/watch?v=HIsEqKPoJXM&list=PLLH3mUGkfFCXps_IYvtPcE9vcvqmGMpRK&index=7)
-
-[Power Ups](https://www.youtube.com/watch?v=CLSiRf_OrBk)
+[Terraria music](https://terraria.gamepedia.com/Music)
 
 ## Gameplay video
 
