@@ -24,3 +24,9 @@ Ik heb veel tutorials gekeken van Brackeys en af en toe van andere kleinere yout
 [Random Tiles](https://www.youtube.com/watch?v=HIsEqKPoJXM&list=PLLH3mUGkfFCXps_IYvtPcE9vcvqmGMpRK&index=7)
 
 [Power Ups](https://www.youtube.com/watch?v=CLSiRf_OrBk)
+
+## Gameplay video
+
+De video is langer dan 1 minuut, ik hoop niet dat dat een super groot probleem is.
+
+[Youtube gameplay video](https://www.youtube.com/watch?v=zKbaraFfxSE&feature=youtu.be)
